@@ -47,6 +47,7 @@ public sealed class GhostscriptFactAttribute : FactAttribute
 /// find-codes rasterisation (#71): resolution chosen from the page size before Ghostscript,
 /// pages read one at a time, only scanned pages charged, ImageMagick policy in force.
 /// </summary>
+[Collection("ProcessMemory")]
 public class CodeScanRasterTests
 {
     private const float A4W = 595.28f, A4H = 841.89f;
@@ -522,3 +523,7 @@ public class CodeScanRasterTests
         canvas.Release();
     }
 }
+
+/// <summary>The memory test reads the working set of the whole process, so nothing else may run beside it.</summary>
+[CollectionDefinition("ProcessMemory", DisableParallelization = true)]
+public class ProcessMemoryCollection;
