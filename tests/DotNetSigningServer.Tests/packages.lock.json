@@ -107,30 +107,30 @@
       },
       "itext": {
         "type": "Transitive",
-        "resolved": "9.8.0",
-        "contentHash": "p98MrglyOP5SQdY2rkK65R9IjRtaVE37UT/FptQTmsO8HPKAYZgWbGrMcGlxKL/b9rdHA6htSsAdf80N9KPLdA==",
+        "resolved": "9.8.2",
+        "contentHash": "Goly+Z/HIk5xdiLQEWdFZBOC4r2gSXGqbrzOD7k2BTIIa6bDj75QTLPk6DJhzolCIS4PM2yRSNCLzOnlaO9FKg==",
         "dependencies": {
           "Microsoft.DotNet.PlatformAbstractions": "1.1.0",
           "Microsoft.Extensions.DependencyModel": "10.0.2",
           "System.IO.FileSystem.Primitives": "4.3.0",
           "System.Runtime.Loader": "4.3.0",
           "System.Security.Cryptography.Xml": "6.0.2",
-          "itext.commons": "9.8.0"
+          "itext.commons": "9.8.2"
         }
       },
       "itext.bouncy-castle-adapter": {
         "type": "Transitive",
-        "resolved": "9.8.0",
-        "contentHash": "3NBR1CByr6gwWSwYgEpT5zaCi3Xd1fZF/qPt1IfemX2LAh76IPH5mtV/C1YYe4g4eSCKx7I5WeAocOpTlDOW7w==",
+        "resolved": "9.8.2",
+        "contentHash": "6foKNim+K1PpLT+wgH+xiCAae9R/t3r34G61NgJxdAJWl9PiZkZ+HNsQfT9pbMxNBIGWFKdjw3YfQZFt9e9t1A==",
         "dependencies": {
           "BouncyCastle.Cryptography": "2.7.0",
-          "itext.commons": "9.8.0"
+          "itext.commons": "9.8.2"
         }
       },
       "itext.commons": {
         "type": "Transitive",
-        "resolved": "9.8.0",
-        "contentHash": "0rzuGfScGe9pZScX5d4GpNijZV/KgjDWNF4pFsYqj3NNi7MVF5Q2ftNpIuQicDJybapIbnN6/piVqnWJ4DC2HQ==",
+        "resolved": "9.8.2",
+        "contentHash": "XyQHx8pxdlMnMi6WIQgr18pTRZEd4gvX/NXkbNxjhevFozmx9z9lF2wuC2CMDadojfw6ji55fKRwxa8lwNx3fg==",
         "dependencies": {
           "Microsoft.Extensions.Logging": "5.0.0",
           "System.Text.Encoding.CodePages": "4.3.0",
@@ -1068,8 +1068,8 @@
           "System.Text.Json": "[10.0.16, )",
           "Testcontainers.PostgreSql": "[4.10.0, )",
           "ZXing.Net": "[0.16.11, )",
-          "itext": "[9.8.0, )",
-          "itext.bouncy-castle-adapter": "[9.8.0, )"
+          "itext": "[9.8.2, )",
+          "itext.bouncy-castle-adapter": "[9.8.2, )"
         }
       }
     }
