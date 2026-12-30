@@ -14,6 +14,8 @@ namespace DotNetSigningServer.Models
         public SignatureAppearanceOptions? Appearance { get; set; }
         public Guid? TemplateId { get; set; }
         public string? SignerName { get; set; }
+        /// <summary>Company row of the appearance; empty = none (there is no certificate to read it from).</summary>
+        public string? CompanyName { get; set; }
         /// <summary>Flatten the form and remove active content first (#184); skipped on a signed document.</summary>
         public bool FlattenForm { get; set; }
         /// <summary>Convert to PDF/A before signing (#184). A signed document must already be PDF/A.</summary>

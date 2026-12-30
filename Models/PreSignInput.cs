@@ -29,6 +29,8 @@ namespace DotNetSigningServer.Models
         public string? VerificationMode { get; set; }
         /// <summary>Display name used in the signer row. Overrides CN/GN+SN extracted from the cert chain when provided.</summary>
         public string? SignerName { get; set; }
+        /// <summary>Company row of the appearance; the certificate's <c>O=</c> wins, this fills a missing one.</summary>
+        public string? CompanyName { get; set; }
         /// <summary>Custom fillable text fields stamped into the PDF before the hash is computed, so they fall under this signature.</summary>
         public List<PreSignFieldInput>? Fields { get; set; }
         /// <summary>Image signature drawn into the page content before the field, covered by this signature (portál #511).</summary>

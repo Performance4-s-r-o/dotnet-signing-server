@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using DotNetSigningServer.Exceptions;
 using DotNetSigningServer.Models;
 using DotNetSigningServer.Services.SignatureDesign;
@@ -26,18 +27,15 @@ namespace DotNetSigningServer.Services
         /// <param name="keepPdfA">Set when the document was prepared as PDF/A (#184): it is written as a
         /// PDF/A document, so iText checks what is drawn (fonts, images) and keeps the metadata in step.</param>
         public string ApplyVisualSign(VisualSignInput input, byte[] pdfBytes, PdfAConformance? keepPdfA = null) =>
-            Convert.ToBase64String(Draw(input, pdfBytes, keepPdfA, companyName: null).Pdf);
+            Convert.ToBase64String(Draw(input, pdfBytes, keepPdfA).Pdf);
 
         /// <summary>
         /// Content stamp of presign (portál #511): the same drawing as visual-sign, with the box where it landed.
         /// </summary>
         public static (byte[] Pdf, int Page, Rectangle Rect) StampContent(ContentStampInput input, byte[] pdfBytes, PdfAConformance? keepPdfA) =>
-            Draw(input.ToVisualSign(), pdfBytes, keepPdfA, CompanyOf(input));
+            Draw(input.ToVisualSign(), pdfBytes, keepPdfA);
 
-        internal static string? CompanyOf(ContentStampInput input) =>
-            string.IsNullOrWhiteSpace(input.CompanyName) ? null : input.CompanyName;
-
-        private static (byte[] Pdf, int Page, Rectangle Rect) Draw(VisualSignInput input, byte[] pdfBytes, PdfAConformance? keepPdfA, string? companyName)
+        private static (byte[] Pdf, int Page, Rectangle Rect) Draw(VisualSignInput input, byte[] pdfBytes, PdfAConformance? keepPdfA)
         {
             using var msIn = new MemoryStream(pdfBytes);
             using var msOut = new MemoryStream();
@@ -49,7 +47,7 @@ namespace DotNetSigningServer.Services
                 ? new iText.Pdfa.PdfADocument(reader, writer, stamping)
                 : new PdfDocument(reader, writer, stamping);
 
-            var plan = PlanStamp(input, pdfDoc, companyName);
+            var plan = PlanStamp(input, pdfDoc);
             DrawIntoContent(plan, pdfDoc);
             pdfDoc.Close();
 
@@ -98,7 +96,7 @@ namespace DotNetSigningServer.Services
             {
                 using (var pdfDoc = new PdfDocument(new PdfReader(new MemoryStream(pdfBytes)), new PdfWriter(msDrawn)))
                 {
-                    var plan = PlanStamp(input, pdfDoc, companyName: null);
+                    var plan = PlanStamp(input, pdfDoc);
                     var xobject = Render(plan, pdfDoc);
                     var stampCanvas = new PdfCanvas(xobject, pdfDoc);
                     DrawWatermark(stampCanvas, new Rectangle(0, 0, plan.Rect.GetWidth(), plan.Rect.GetHeight()), watermark, 0.9f);
@@ -160,17 +158,15 @@ namespace DotNetSigningServer.Services
         /// <summary>Where a stamp lands, before anything is drawn.</summary>
         public sealed class StampPlan
         {
-            internal StampPlan(VisualSignInput input, string? companyName, int page, Rectangle rect, PageFrame frame)
+            internal StampPlan(VisualSignInput input, int page, Rectangle rect, PageFrame frame)
             {
                 Input = input;
-                CompanyName = companyName;
                 Page = page;
                 Rect = rect;
                 Frame = frame;
             }
 
             internal VisualSignInput Input { get; }
-            internal string? CompanyName { get; }
             public int Page { get; }
             /// <summary>The box in the client frame (CropBox corner, as displayed), see <see cref="PageFrame"/>.</summary>
             public Rectangle Rect { get; }
@@ -180,14 +176,14 @@ namespace DotNetSigningServer.Services
         }
 
         /// <summary>The stamp's box on its page: the request's <c>SignRect</c>, clamped to the visible page (CropBox, client frame).</summary>
-        public static StampPlan PlanStamp(VisualSignInput input, PdfDocument pdfDoc, string? companyName)
+        public static StampPlan PlanStamp(VisualSignInput input, PdfDocument pdfDoc)
         {
             int pageNumber = input.SignPageNumber <= 0 ? 1 : input.SignPageNumber;
             var page = pdfDoc.GetPage(pageNumber);
             var (width, height) = SignatureAppearance.Size(input.SignRect);
             var frame = PageFrame.Of(page);
             var rect = ClampToPage(new Rectangle(input.SignRect.X, input.SignRect.Y, width, height), frame.Box);
-            return new StampPlan(input, companyName, pageNumber, rect, frame);
+            return new StampPlan(input, pageNumber, rect, frame);
         }
 
         /// <summary>
@@ -246,7 +242,7 @@ namespace DotNetSigningServer.Services
                 StampImage = input.StampImageContent,
                 BackgroundImage = input.BackgroundImageContent,
                 Name = input.SignerName,
-                Company = plan.CompanyName,
+                Company = input.CompanyName,
                 Reason = input.Reason,
                 Location = input.Location,
             }, plan.Rect.GetWidth(), plan.Rect.GetHeight());
@@ -281,7 +277,8 @@ namespace DotNetSigningServer.Services
             string? companyLogoContent = null,
             bool visible = true,
             PageFrame? frame = null,
-            string? signerNameOverride = null)
+            string? signerNameOverride = null,
+            string? companyName = null)
         {
             SignerProperties signerProperties = new SignerProperties()
                 .SetFieldName(fieldName)
@@ -330,7 +327,8 @@ namespace DotNetSigningServer.Services
                 StampImage = stampImageContent,
                 BackgroundImage = backgroundImageContent,
                 Name = cn,
-                Company = org,
+                // The certificate is the stronger source; the caller's name only fills a missing O=.
+                Company = string.IsNullOrWhiteSpace(org) ? companyName : org,
                 Reason = reason,
                 Location = location,
             }, rect.GetWidth(), rect.GetHeight());
@@ -362,11 +360,11 @@ namespace DotNetSigningServer.Services
         private static string? ExtractDnField(string? subjectDN, string prefix)
         {
             if (string.IsNullOrWhiteSpace(subjectDN) || string.IsNullOrWhiteSpace(prefix)) return null;
-            var part = subjectDN
-                .Split(',')
+            // A comma inside a value is escaped ("O=Firma\, s.r.o."), so split only on the unescaped ones.
+            var part = Regex.Split(subjectDN, @"(?<!\\),")
                 .Select(p => p.Trim())
                 .FirstOrDefault(p => p.StartsWith(prefix, StringComparison.OrdinalIgnoreCase));
-            return part?.Substring(prefix.Length);
+            return part == null ? null : Regex.Replace(part.Substring(prefix.Length), @"\\(.)", "$1");
         }
     }
 }

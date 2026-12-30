@@ -23,6 +23,8 @@ namespace DotNetSigningServer.Models
         public Guid? TemplateId { get; set; }
         /// <summary>Display name used in the signer row. Falls back to empty when unset.</summary>
         public string? SignerName { get; set; }
+        /// <summary>Company row of the appearance; empty = none (there is no certificate to read it from).</summary>
+        public string? CompanyName { get; set; }
         /// <summary>
         /// Whether the timestamp draws a box on the page. Defaults to true for the
         /// standalone "stamp this document" use.

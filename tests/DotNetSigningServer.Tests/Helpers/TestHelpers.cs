@@ -45,7 +45,7 @@ public static class TestHelpers
     /// Creates a self-signed RSA 2048 certificate suitable for PDF signing tests.
     /// Returns (PEM certificate string, PFX base64 content, PFX password).
     /// </summary>
-    public static (string CertificatePem, string PfxBase64, string PfxPassword) CreateTestCertificate()
+    public static (string CertificatePem, string PfxBase64, string PfxPassword) CreateTestCertificate(string subject = "CN=Test Signer, O=Unit Tests")
     {
         const string password = "test-password";
 
@@ -54,7 +54,7 @@ public static class TestHelpers
         AsymmetricCipherKeyPair keyPair = keyPairGen.GenerateKeyPair();
 
         var certGen = new X509V3CertificateGenerator();
-        var dn = new X509Name("CN=Test Signer, O=Unit Tests");
+        var dn = new X509Name(subject);
         certGen.SetSerialNumber(BigInteger.ProbablePrime(120, new Random()));
         certGen.SetIssuerDN(dn);
         certGen.SetSubjectDN(dn);
