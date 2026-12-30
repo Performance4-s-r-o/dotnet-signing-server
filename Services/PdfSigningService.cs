@@ -97,6 +97,7 @@ namespace DotNetSigningServer.Services
                 input.CompanyLogoContent,
                 visible: true,
                 signerNameOverride: input.SignerName,
+                companyName: input.CompanyName,
                 stamp: stampPlan));
             DocumentPreparation.EnsurePreserved(pdfWithPlaceholder, keepPdfA);
 
@@ -133,8 +134,7 @@ namespace DotNetSigningServer.Services
                 throw new ApiValidationException(CertifiedNoChangesCode);
             }
 
-            var stamp = PdfVisualSigningService.PlanStamp(
-                input.ContentStamp.ToVisualSign(), doc, PdfVisualSigningService.CompanyOf(input.ContentStamp));
+            var stamp = PdfVisualSigningService.PlanStamp(input.ContentStamp.ToVisualSign(), doc);
             var obstacles = SealPlacement.ObstaclesOn(doc, stamp.Page, input.Occupied);
             if (obstacles.Occupied.Any(o => SealPlacement.Overlaps(stamp.Rect, o)))
             {
@@ -307,7 +307,8 @@ namespace DotNetSigningServer.Services
                 input.CompanyLogoContent,
                 visible: input.Visible,
                 frame: signerFrame,
-                signerNameOverride: input.SignerName);
+                signerNameOverride: input.SignerName,
+                companyName: input.CompanyName);
 
             signer.SetSignerProperties(signerProperties);
             ApplySignerName(signer, input.SignerName);
@@ -587,6 +588,7 @@ namespace DotNetSigningServer.Services
             string? companyLogoContent = null,
             bool visible = true,
             string? signerNameOverride = null,
+            string? companyName = null,
             ContentStampPlan? stamp = null)
         {
             using var msIn = new MemoryStream(originalPdf);
@@ -620,7 +622,8 @@ namespace DotNetSigningServer.Services
                 companyLogoContent,
                 visible,
                 frame: signerFrame,
-                signerNameOverride: signerNameOverride);
+                signerNameOverride: signerNameOverride,
+                companyName: companyName);
 
             signer.SetSignerProperties(signerProperties);
             ApplySignerName(signer, signerNameOverride, stamp == null ? null : SealPlacement.StampMarker(stamp.Stamp.Page, stamp.Stamp.PageRect));

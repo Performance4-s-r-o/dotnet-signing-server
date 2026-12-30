@@ -31,6 +31,7 @@ namespace DotNetSigningServer.Models
             BackgroundImageContent = BackgroundImageContent,
             Appearance = Appearance,
             SignerName = SignerName,
+            CompanyName = CompanyName,
         };
     }
 
