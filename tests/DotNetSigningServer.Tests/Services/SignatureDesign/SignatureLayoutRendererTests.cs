@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Text.Json.Nodes;
+using DotNetSigningServer.Services;
 using DotNetSigningServer.Services.SignatureDesign;
 using iText.IO.Image;
 using iText.Kernel.Geom;
@@ -171,5 +172,65 @@ public class SignatureLayoutRendererTests
     {
         Assert.Equal(51 + 18, SignatureLayoutRenderer.PatternPrimitives("grid", 4, 200, 70).Lines.Count);
         Assert.Equal(50 * 17, SignatureLayoutRenderer.PatternPrimitives("dots", 4, 200, 70).Dots.Count);
+    }
+
+    private const string Pangram = "Příliš žluťoučký kůň úpěl ďábelské ódy";
+    private const string CzechSlovakLetters = "áäčďéěíĺľňóôŕřšťúůýžÁÄČĎÉĚÍĹĽŇÓÔŔŘŠŤÚŮÝŽ";
+
+    public static TheoryData<string> Families => new(SignatureLayoutModel.FontFamilies);
+
+    [Theory]
+    [MemberData(nameof(Families))]
+    public void Every_family_draws_the_czech_and_slovak_alphabet(string family)
+    {
+        foreach (bool bold in new[] { false, true })
+        {
+            var font = AppFonts.Load(AppFonts.FamilyFromLegacyName(family), bold);
+            foreach (var ch in CzechSlovakLetters + "„“–…·")
+            {
+                Assert.True(font.ContainsGlyph(ch), $"{family} (bold: {bold}) has no '{ch}'");
+                // The layout measures with the table, the PDF draws with the font: both must agree.
+                Assert.Equal(font.GetWidth(ch), FontMetrics.TextWidth(ch.ToString(), family, bold, 1000), 1.0);
+            }
+        }
+
+        var layout = SignatureLayoutEngine.Compute(new SignatureLayoutInput
+        {
+            Model = new SignatureLayoutModel { FontFamily = family, Left = "none" },
+            Width = 320,
+            Height = 110,
+            Values = new SignatureLayoutValues { Name = Pangram, Company = Pangram, Date = CzechSlovakLetters },
+        });
+        Assert.Equal(family, layout.FontFamily);
+
+        var outDir = Environment.GetEnvironmentVariable("SIGNATURE_LAYOUT_PDF_OUT");
+        using var ms = new MemoryStream();
+        using (var doc = new PdfDocument(new PdfWriter(ms)))
+            new PdfCanvas(doc.AddNewPage(new PageSize(340, 130))).AddXObjectAt(SignatureLayoutRenderer.Render(doc, layout, Images()), 10, 10);
+        if (!string.IsNullOrEmpty(outDir)) File.WriteAllBytes(System.IO.Path.Combine(outDir, $"font-{family}.pdf"), ms.ToArray());
+
+        using var read = new PdfDocument(new PdfReader(new MemoryStream(ms.ToArray())));
+        var text = PdfTextExtractor.GetTextFromPage(read.GetPage(1));
+        Assert.Equal(2, text.Split(Pangram).Length - 1); // bold name, regular company
+        Assert.Contains(CzechSlovakLetters, text);
+    }
+
+    [Theory]
+    [InlineData("Inter", "Helvetica")]
+    [InlineData("Lora", "Times")]
+    [InlineData("JetBrains Mono", "Courier")]
+    public void A_name_the_font_cannot_draw_uses_the_liberation_counterpart(string family, string expected)
+    {
+        var input = new SignatureLayoutInput
+        {
+            Model = new SignatureLayoutModel { FontFamily = family },
+            Width = 260,
+            Height = 90,
+            Values = new SignatureLayoutValues { Name = "Пётр Иванов" },
+        };
+        var layout = SignatureLayoutEngine.Compute(input);
+        Assert.Equal(expected, layout.FontFamily);
+        Assert.Equal("Пётр Иванов", layout.Text!.Lines[0].Runs[0].Text);
+        Assert.Equal(family, input.Model.FontFamily);
     }
 }

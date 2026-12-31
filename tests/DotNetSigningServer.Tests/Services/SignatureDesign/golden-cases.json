@@ -9377,5 +9377,4210 @@
     ]
    }
   }
+ },
+ {
+  "name": "fixed-4pt-column@S",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 4,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 150,
+   "height": 50,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 150,
+   "height": 50,
+   "mode": "narrow",
+   "direction": "column",
+   "padding": 3,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 3,
+      "y": 3,
+      "w": 144,
+      "h": 18.45
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 3,
+     "y": 24.45,
+     "w": 144,
+     "h": 22.55
+    },
+    "fontSize": 4,
+    "lineHeight": 4.8,
+    "align": "center",
+    "lines": [
+     {
+      "baseline": 29.93,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 60.44,
+        "width": 29.12,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 34.73,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 57.44,
+        "width": 35.12,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 39.53,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 46.21,
+        "width": 57.58,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 44.33,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 58.32,
+        "width": 33.36,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-4pt-row@S",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 4,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 150,
+   "height": 50,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 150,
+   "height": 50,
+   "mode": "narrow",
+   "direction": "column",
+   "padding": 3,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 3,
+      "y": 3,
+      "w": 144,
+      "h": 18.45
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 3,
+     "y": 24.45,
+     "w": 144,
+     "h": 22.55
+    },
+    "fontSize": 4,
+    "lineHeight": 4.8,
+    "align": "center",
+    "lines": [
+     {
+      "baseline": 34.73,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 10.53,
+        "width": 29.12,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 39.66,
+        "width": 3.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 43.21,
+        "width": 35.12,
+        "bold": false,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 78.34,
+        "width": 3.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 81.89,
+        "width": 57.58,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 39.53,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 58.32,
+        "width": 33.36,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-6pt-column@S",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 6,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 150,
+   "height": 50,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 150,
+   "height": 50,
+   "mode": "narrow",
+   "direction": "column",
+   "padding": 3,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 3,
+      "y": 3,
+      "w": 144,
+      "h": 18.45
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 3,
+     "y": 24.45,
+     "w": 144,
+     "h": 22.55
+    },
+    "fontSize": 6,
+    "lineHeight": 7.2,
+    "align": "center",
+    "lines": [
+     {
+      "baseline": 30.63,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 53.16,
+        "width": 43.69,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 37.83,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 48.66,
+        "width": 52.69,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 45.03,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 31.82,
+        "width": 86.36,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-6pt-row@S",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 6,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 150,
+   "height": 50,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 150,
+   "height": 50,
+   "mode": "narrow",
+   "direction": "column",
+   "padding": 3,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 3,
+      "y": 3,
+      "w": 144,
+      "h": 18.45
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 3,
+     "y": 24.45,
+     "w": 144,
+     "h": 22.55
+    },
+    "fontSize": 6,
+    "lineHeight": 7.2,
+    "align": "center",
+    "lines": [
+     {
+      "baseline": 34.22,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 24.15,
+        "width": 43.69,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 67.83,
+        "width": 5.33,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 73.17,
+        "width": 52.69,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 41.43,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 4.13,
+        "width": 86.36,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 90.5,
+        "width": 5.33,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 95.83,
+        "width": 50.04,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-8pt-column@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 8,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 8,
+    "lineHeight": 9.6,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 43.4,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 58.25,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 53,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 109.26,
+        "width": 70.25,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 62.6,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 115.15,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 72.2,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 109.26,
+        "width": 66.72,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-8pt-row@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 8,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 8,
+    "lineHeight": 9.6,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 53,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 58.25,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 167.51,
+        "width": 7.11,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 174.62,
+        "width": 70.25,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 62.6,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 115.15,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 224.42,
+        "width": 7.11,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 231.53,
+        "width": 66.72,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-10pt-column@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 10,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 10,
+    "lineHeight": 12,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 40.5,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 72.81,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 52.5,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 109.26,
+        "width": 87.81,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 64.5,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 143.94,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 76.5,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 109.26,
+        "width": 83.4,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-10pt-row@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 10,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 8.5,
+    "lineHeight": 10.2,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 52.88,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 61.89,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 171.15,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 178.71,
+        "width": 74.64,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 63.08,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 122.35,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 231.61,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 239.17,
+        "width": 70.89,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-12pt-column@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 12,
+    "lineHeight": 14.4,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 37.6,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 87.37,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 52,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 109.26,
+        "width": 105.37,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 66.4,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 172.73,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 80.8,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 109.26,
+        "width": 100.08,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-12pt-row@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 8.5,
+    "lineHeight": 10.2,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 52.88,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 61.89,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 171.15,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 178.71,
+        "width": 74.64,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 63.08,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 122.35,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 231.61,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 239.17,
+        "width": 70.89,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-14pt-column@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 14,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 14,
+    "lineHeight": 16.8,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 34.7,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 101.93,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 51.5,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 109.26,
+        "width": 122.93,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 68.3,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 201.52,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 85.1,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 109.26,
+        "width": 116.76,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-14pt-row@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 14,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 8.5,
+    "lineHeight": 10.2,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 52.88,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 61.89,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 171.15,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 178.71,
+        "width": 74.64,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 63.08,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 122.35,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 231.61,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 239.17,
+        "width": 70.89,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-16pt-column@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 16,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 31.8,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 116.5,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 51,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 109.26,
+        "width": 140.5,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 70.2,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah s…",
+        "x": 109.26,
+        "width": 195.63,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 89.4,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 109.26,
+        "width": 133.44,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "fixed-16pt-row@XL",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "row",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Helvetica",
+    "fontSize": 16,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 320,
+   "height": 110,
+   "values": {
+    "name": "Jana Nováková",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   },
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 320,
+   "height": 110,
+   "mode": "full",
+   "direction": "row",
+   "padding": 6.6,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 6.6,
+      "y": 6.6,
+      "w": 96.06,
+      "h": 96.8
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 109.26,
+     "y": 6.6,
+     "w": 204.14,
+     "h": 96.8
+    },
+    "fontSize": 8.5,
+    "lineHeight": 10.2,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 52.88,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Jana Nováková",
+        "x": 109.26,
+        "width": 61.89,
+        "bold": true,
+        "tone": "primary"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 171.15,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 178.71,
+        "width": 74.64,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 63.08,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 109.26,
+        "width": 122.35,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": null,
+        "text": " · ",
+        "x": 231.61,
+        "width": 7.56,
+        "bold": false,
+        "tone": "muted"
+       },
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 239.17,
+        "width": 70.89,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Inter",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Inter",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Příliš žluťoučký kůň",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Inter",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 10.75,
+    "lineHeight": 12.9,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 29.41,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Příliš žluťoučký kůň",
+        "x": 88.82,
+        "width": 103.65,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.31,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 101.29,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 55.21,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 164.66,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 68.11,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 89.12,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Inter@cyrillic",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Inter",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Пётр Иванов",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 11.5,
+    "lineHeight": 13.8,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 28.33,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Пётр Иванов",
+        "x": 88.82,
+        "width": 73.3,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.13,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 100.98,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 55.93,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 165.53,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 69.72,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 95.91,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Source Sans 3",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Source Sans 3",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Příliš žluťoučký kůň",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Source Sans 3",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 12.25,
+    "lineHeight": 14.7,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 27.24,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Příliš žluťoučký kůň",
+        "x": 88.82,
+        "width": 106.81,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 41.94,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 100.13,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 56.64,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 164.81,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 71.34,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 89.56,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Source Sans 3@cyrillic",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Source Sans 3",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Пётр Иванов",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Helvetica",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 11.5,
+    "lineHeight": 13.8,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 28.33,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Пётр Иванов",
+        "x": 88.82,
+        "width": 73.3,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.13,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 100.98,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 55.93,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 165.53,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 69.72,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 95.91,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Lora",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Lora",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Příliš žluťoučký kůň",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Lora",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 11,
+    "lineHeight": 13.2,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 29.05,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Příliš žluťoučký kůň",
+        "x": 88.82,
+        "width": 106.15,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.25,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 99.57,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 55.45,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 162.67,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 68.65,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 81.76,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Lora@cyrillic",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Lora",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Пётр Иванов",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Times",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 12.25,
+    "lineHeight": 14.7,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 27.24,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Пётр Иванов",
+        "x": 88.82,
+        "width": 72.92,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 41.94,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 95.93,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 56.64,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 163,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 71.34,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 92.22,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Merriweather",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Merriweather",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Příliš žluťoučký kůň",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Merriweather",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 10.5,
+    "lineHeight": 12.6,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 29.78,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Příliš žluťoučký kůň",
+        "x": 88.82,
+        "width": 105.03,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.38,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 98.53,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 54.98,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 163.64,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 67.57,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 85.07,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-Merriweather@cyrillic",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "Merriweather",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Пётр Иванов",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Times",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 12.25,
+    "lineHeight": 14.7,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 27.24,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Пётр Иванов",
+        "x": 88.82,
+        "width": 72.92,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 41.94,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 95.93,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 56.64,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 163,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 71.34,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 92.22,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-JetBrains Mono",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "JetBrains Mono",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Příliš žluťoučký kůň",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "JetBrains Mono",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 9,
+    "lineHeight": 10.8,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 31.95,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Příliš žluťoučký kůň",
+        "x": 88.82,
+        "width": 108,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.75,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 102.6,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 53.55,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 162,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 64.35,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 97.2,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "font-JetBrains Mono@cyrillic",
+  "input": {
+   "model": {
+    "version": 1,
+    "left": "sig",
+    "right": "none",
+    "order": [
+     "left",
+     "text",
+     "right"
+    ],
+    "direction": "row",
+    "textDirection": "column",
+    "splitLeft": 32,
+    "splitRight": 26,
+    "elements": {
+     "name": {
+      "enabled": true,
+      "bold": true,
+      "prefix": null
+     },
+     "company": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "reason": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "location": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     },
+     "date": {
+      "enabled": true,
+      "bold": false,
+      "prefix": null
+     },
+     "text": {
+      "enabled": false,
+      "bold": false,
+      "prefix": null
+     }
+    },
+    "customText": null,
+    "fontFamily": "JetBrains Mono",
+    "fontSize": null,
+    "textColor": "#1f1f1f",
+    "background": {
+     "kind": "none",
+     "color": "#ffffff",
+     "pattern": "diag",
+     "patternColor": "#1b3a8c",
+     "opacity": 60,
+     "imageFit": "cover"
+    },
+    "radius": "none"
+   },
+   "width": 260,
+   "height": 90,
+   "labels": {
+    "reason": "Důvod:",
+    "location": "Místo:"
+   },
+   "assets": {
+    "sig": true,
+    "logo": true,
+    "image": true,
+    "backgroundImage": true
+   },
+   "values": {
+    "name": "Пётр Иванов",
+    "company": "Performance4 s.r.o.",
+    "reason": "Schvaluji obsah smlouvy",
+    "location": "Praha",
+    "date": "12. 11. 2026 14:32"
+   }
+  },
+  "expected": {
+   "version": 1,
+   "width": 260,
+   "height": 90,
+   "mode": "full",
+   "direction": "row",
+   "padding": 5.4,
+   "radius": 0,
+   "fontFamily": "Courier",
+   "textColor": "#1f1f1f",
+   "background": {
+    "kind": "none"
+   },
+   "zones": [
+    {
+     "section": "left",
+     "kind": "sig",
+     "rect": {
+      "x": 5.4,
+      "y": 5.4,
+      "w": 78.02,
+      "h": 79.2
+     }
+    }
+   ],
+   "text": {
+    "rect": {
+     "x": 88.82,
+     "y": 5.4,
+     "w": 165.78,
+     "h": 79.2
+    },
+    "fontSize": 9,
+    "lineHeight": 10.8,
+    "align": "left",
+    "lines": [
+     {
+      "baseline": 31.95,
+      "runs": [
+       {
+        "element": "name",
+        "text": "Пётр Иванов",
+        "x": 88.82,
+        "width": 59.4,
+        "bold": true,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 42.75,
+      "runs": [
+       {
+        "element": "company",
+        "text": "Performance4 s.r.o.",
+        "x": 88.82,
+        "width": 102.6,
+        "bold": false,
+        "tone": "primary"
+       }
+      ]
+     },
+     {
+      "baseline": 53.55,
+      "runs": [
+       {
+        "element": "reason",
+        "text": "Důvod: Schvaluji obsah smlouvy",
+        "x": 88.82,
+        "width": 162,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     },
+     {
+      "baseline": 64.35,
+      "runs": [
+       {
+        "element": "date",
+        "text": "12. 11. 2026 14:32",
+        "x": 88.82,
+        "width": 97.2,
+        "bold": false,
+        "tone": "muted"
+       }
+      ]
+     }
+    ]
+   }
+  }
  }
 ]

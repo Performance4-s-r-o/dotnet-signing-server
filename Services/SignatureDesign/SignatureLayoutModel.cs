@@ -14,8 +14,8 @@ namespace DotNetSigningServer.Services.SignatureDesign
         public static readonly string[] SideKinds = { "sig", "logo", "image", "none" };
         public static readonly string[] SectionKeys = { "left", "text", "right" };
         public static readonly string[] TextElementKeys = { "name", "company", "reason", "location", "date", "text" };
-        public static readonly string[] FontFamilies = { "Helvetica", "Times", "Courier" };
-        public static readonly float[] FixedFontSizes = { 8, 10, 12 };
+        public static readonly string[] FontFamilies = { "Helvetica", "Times", "Courier", "Inter", "Source Sans 3", "Lora", "Merriweather", "JetBrains Mono" };
+        public static readonly float[] FixedFontSizes = { 4, 6, 8, 10, 12, 14, 16 };
         public static readonly string[] BackgroundKinds = { "none", "color", "pattern", "image", "watermark" };
         public static readonly string[] PatternKinds = { "diag", "dots", "grid", "guilloche" };
         public static readonly string[] ImageFits = { "cover", "repeat" };
@@ -99,8 +99,8 @@ namespace DotNetSigningServer.Services.SignatureDesign
             }
             if (CustomText is { Length: > CustomTextMax }) return "customText is too long";
             if (CustomText != null && CustomText.Any(char.IsControl)) return "customText must be one line";
-            if (!FontFamilies.Contains(FontFamily)) return "fontFamily must be Helvetica, Times or Courier";
-            if (FontSize.HasValue && !FixedFontSizes.Contains(FontSize.Value)) return "fontSize must be 8, 10, 12 or null";
+            if (!FontFamilies.Contains(FontFamily)) return $"fontFamily must be one of {string.Join(", ", FontFamilies)}";
+            if (FontSize.HasValue && !FixedFontSizes.Contains(FontSize.Value)) return $"fontSize must be {string.Join(", ", FixedFontSizes)} or null";
             if (!Hex.IsMatch(TextColor ?? "")) return "textColor must be #rrggbb";
             var bg = Background;
             if (bg == null) return "background is required";

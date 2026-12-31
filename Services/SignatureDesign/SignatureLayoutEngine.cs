@@ -11,7 +11,7 @@ namespace DotNetSigningServer.Services.SignatureDesign
     /// </summary>
     /// <remarks>
     /// Responsive rules: the frame never grows; a side zone takes its share (10-60 %), both together at most
-    /// 70 %; the font shrinks with the height (and the width when "auto"), never under 6 pt, and what does not
+    /// 70 %; the font shrinks with the height (and the width when "auto"), never under 6 pt (unless a smaller fixed size was chosen), and what does not
     /// fit ends with an ellipsis; narrower than 170 pt the first side zone goes above the text and the second
     /// hides; lower than 50 pt (or narrower than 120 pt) only the signature (or another image) and the first
     /// line stay; background and watermark fill the whole frame, the corner radius follows the height.
@@ -131,17 +131,20 @@ namespace DotNetSigningServer.Services.SignatureDesign
 
         private sealed record Box(double X, double Y, double W, double H);
 
-        private static LayoutTextBox LayoutColumnText(List<Item> items, SignatureLayoutModel model, Box tr, string align)
+        /// <summary>Lower bound of the font size: 6 pt, less only when a smaller fixed size was chosen.</summary>
+        private static double MinFontOf(SignatureLayoutModel model) => Math.Min(MinFont, model.FontSize ?? MinFont);
+
+        private static LayoutTextBox LayoutColumnText(List<Item> items, SignatureLayoutModel model, string family, Box tr, string align)
         {
-            var family = model.FontFamily;
+            double minFont = MinFontOf(model);
             bool fixedSize = model.FontSize.HasValue;
             double cap = model.FontSize ?? AutoFontCap;
             double widest = 0;
             foreach (var it in items) widest = Math.Max(widest, FontMetrics.TextWidth(it.Text, family, it.Bold, 1));
 
             int n = items.Count;
-            double size = MinFont;
-            for (int q = JsRound(cap * 4); q >= MinFont * 4; q--)
+            double size = minFont;
+            for (int q = JsRound(cap * 4); q >= minFont * 4; q--)
             {
                 double s = q / 4.0;
                 if (n * s * LineHeight <= tr.H && (fixedSize || widest * s <= tr.W))
@@ -151,7 +154,7 @@ namespace DotNetSigningServer.Services.SignatureDesign
                 }
             }
             double lh = size * LineHeight;
-            // A line that does not fit even at 6 pt is dropped, the first one too.
+            // A line that does not fit even at the smallest size is dropped, the first one too.
             int keep = Math.Min(n, (int)Math.Floor((tr.H + 1e-6) / lh));
             double top = tr.Y + (tr.H - keep * lh) / 2;
 
@@ -196,16 +199,16 @@ namespace DotNetSigningServer.Services.SignatureDesign
             return rows;
         }
 
-        private static LayoutTextBox LayoutRowText(List<Item> items, SignatureLayoutModel model, Box tr, string align)
+        private static LayoutTextBox LayoutRowText(List<Item> items, SignatureLayoutModel model, string family, Box tr, string align)
         {
-            var family = model.FontFamily;
+            double minFont = MinFontOf(model);
             double cap = model.FontSize ?? AutoFontCap;
             var widths = items.Select(it => FontMetrics.TextWidth(it.Text, family, it.Bold, 1)).ToArray();
             double sepWidth = FontMetrics.TextWidth(Separator, family, false, 1);
 
             // As few rows as possible while the font stays readable; otherwise the largest font whose rows fit.
-            double size = MinFont;
-            var rows = PackRows(items, widths, sepWidth, MinFont, tr.W);
+            double size = minFont;
+            var rows = PackRows(items, widths, sepWidth, minFont, tr.W);
             bool found = false;
             for (int allowed = 1; allowed <= items.Count && !found; allowed++)
             {
@@ -222,7 +225,7 @@ namespace DotNetSigningServer.Services.SignatureDesign
                     }
                 }
             }
-            for (int q = JsRound(cap * 4); q >= MinFont * 4 && !found; q--)
+            for (int q = JsRound(cap * 4); q >= minFont * 4 && !found; q--)
             {
                 double s = q / 4.0;
                 var candidate = PackRows(items, widths, sepWidth, s, tr.W);
@@ -358,6 +361,7 @@ namespace DotNetSigningServer.Services.SignatureDesign
             {
                 sides = Keep();
             }
+            var family = FontMetrics.DrawableFamily(model.FontFamily, items.Select(it => (it.Text, it.Bold)));
             var inner = new Box(pad, pad, Math.Max(0, W - 2 * pad), Math.Max(0, H - 2 * pad));
 
             (string Direction, List<string> Sections, Dictionary<string, double> Sizes) Plan(bool hasText)
@@ -402,11 +406,11 @@ namespace DotNetSigningServer.Services.SignatureDesign
             }
 
             var planned = Plan(items.Count > 0);
-            // A text band that cannot hold one line at 6 pt gets no room at all.
+            // A text band that cannot hold one line at the smallest size gets no room at all.
             if (items.Count > 0 && sides.Count > 0)
             {
                 double band = planned.Direction == "column" ? planned.Sizes["text"] : inner.H;
-                if (band < MinFont * LineHeight)
+                if (band < MinFontOf(model) * LineHeight)
                 {
                     items = new List<Item>();
                     planned = Plan(false);
@@ -427,8 +431,8 @@ namespace DotNetSigningServer.Services.SignatureDesign
                 if (pos == "text")
                 {
                     text = model.TextDirection == "row"
-                        ? LayoutRowText(items, model, r, align)
-                        : LayoutColumnText(items, model, r, align);
+                        ? LayoutRowText(items, model, family, r, align)
+                        : LayoutColumnText(items, model, family, r, align);
                 }
                 else
                 {
@@ -447,7 +451,7 @@ namespace DotNetSigningServer.Services.SignatureDesign
                 Direction = direction,
                 Padding = R2(pad),
                 Radius = R2(radius),
-                FontFamily = model.FontFamily,
+                FontFamily = family,
                 TextColor = model.TextColor,
                 Background = LayoutBackgroundOf(input),
                 Zones = zones,
