@@ -11,9 +11,9 @@ namespace DotNetSigningServer.Services.SignatureDesign
     /// </summary>
     /// <remarks>
     /// Responsive rules: the frame never grows; a side zone takes its share (10-60 %), both together at most
-    /// 70 %; the font shrinks with the height (and the width when "auto"), never under 6 pt (unless a smaller fixed size was chosen), and what does not
-    /// fit ends with an ellipsis; narrower than 170 pt the first side zone goes above the text and the second
-    /// hides; lower than 50 pt (or narrower than 120 pt) only the signature (or another image) and the first
+    /// 70 %; the font shrinks with the height (and the width when "auto"), never under 6 pt (unless a smaller
+    /// fixed size was chosen), and what does not fit ends with an ellipsis; narrower than 170 pt
+    /// the first side zone goes above the text and the second hides; lower than 50 pt (or narrower than 120 pt) only the signature (or another image) and the first
     /// line stay; background and watermark fill the whole frame, the corner radius follows the height.
     /// </remarks>
     public static class SignatureLayoutEngine

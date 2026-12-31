@@ -39,7 +39,7 @@ namespace DotNetSigningServer.Services.SignatureDesign
 
         /// <summary>
         /// Family that can draw the whole text: the chosen one, or its Liberation counterpart when the
-        /// chosen font lacks a character (Greek, Cyrillic), so a name never turns into blank boxes.
+        /// chosen font lacks a character (Greek, Cyrillic), so a Cyrillic name does not vanish from the PDF.
         /// </summary>
         public static string DrawableFamily(string family, IEnumerable<(string Text, bool Bold)> texts)
         {
@@ -53,7 +53,8 @@ namespace DotNetSigningServer.Services.SignatureDesign
             {
                 "Lora" or "Merriweather" => "Times",
                 "JetBrains Mono" => "Courier",
-                _ => "Helvetica",
+                "Inter" or "Source Sans 3" => "Helvetica",
+                _ => throw new InvalidOperationException($"No fallback font for {family}"),
             };
         }
 

@@ -98,10 +98,20 @@ public class SignatureLayoutRendererTests
         SignatureLayoutRenderer.Render(doc, Layout(m => { m.Background.Kind = "pattern"; m.Elements.Reason.Enabled = true; }), Images(), transparencyAllowed: false);
     }
 
+    public static TheoryData<bool, string> PdfaFamilies()
+    {
+        var data = new TheoryData<bool, string>();
+        foreach (var family in SignatureLayoutModel.FontFamilies)
+        {
+            data.Add(false, family);
+            data.Add(true, family);
+        }
+        return data;
+    }
+
     [Theory]
-    [InlineData(false)]
-    [InlineData(true)]
-    public void Renders_into_pdfa(bool pdfa1)
+    [MemberData(nameof(PdfaFamilies))]
+    public void Renders_into_pdfa(bool pdfa1, string family)
     {
         var icc = File.OpenRead(System.IO.Path.Combine(AppContext.BaseDirectory, "Resources", "srgb.icc"));
         using var ms = new MemoryStream();
@@ -110,7 +120,7 @@ public class SignatureLayoutRendererTests
                    new PdfOutputIntent("Custom", "", "http://www.color.org", "sRGB IEC61966-2.1", icc)))
         {
             var page = doc.AddNewPage(new PageSize(300, 120));
-            var layout = Layout(m => { m.Background.Kind = "pattern"; m.Elements.Reason.Enabled = true; });
+            var layout = Layout(m => { m.FontFamily = family; m.Background.Kind = "pattern"; m.Elements.Reason.Enabled = true; });
             var images = Images();
             new PdfCanvas(page).AddXObjectAt(SignatureLayoutRenderer.Render(doc, layout, images, transparencyAllowed: !pdfa1), 10, 10);
         }
