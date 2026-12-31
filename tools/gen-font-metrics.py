@@ -9,7 +9,9 @@ EXTRA = [0x2013, 0x2014, 0x2018, 0x2019, 0x201A, 0x201C, 0x201D, 0x201E, 0x2022,
 # Latin-1, Latin Extended-A/B, Greek, Cyrillic and typographic marks.
 CODEPOINTS = (list(range(0x20, 0x7F)) + list(range(0xA0, 0x250)) + list(range(0x370, 0x400))
               + list(range(0x400, 0x500)) + EXTRA)
-FAMILIES = {"Helvetica": "LiberationSans", "Times": "LiberationSerif", "Courier": "LiberationMono"}
+FAMILIES = {"Helvetica": "LiberationSans", "Times": "LiberationSerif", "Courier": "LiberationMono",
+            "Inter": "Inter", "Source Sans 3": "SourceSans3", "Lora": "Lora", "Merriweather": "Merriweather",
+            "JetBrains Mono": "JetBrainsMono"}
 
 out = {"unitsPerEm": 1000, "codepoints": "".join(chr(c) for c in CODEPOINTS), "fonts": {}}
 for family, stem in FAMILIES.items():
@@ -21,5 +23,9 @@ for family, stem in FAMILIES.items():
             return None if g is None else round(hmtx[g][0] * 1000 / upm)
         widths = [w(c) for c in CODEPOINTS]
         fallback = w(ord("n"))
-        out["fonts"][f"{family}-{weight}"] = {"fallback": fallback, "widths": [x if x is not None else fallback for x in widths]}
+        table = {"fallback": fallback, "widths": [x if x is not None else fallback for x in widths]}
+        # Characters the font lacks (Greek, Cyrillic): the engine then draws with the Liberation counterpart.
+        if not stem.startswith("Liberation"):
+            table["missing"] = "".join(chr(c) for c, x in zip(CODEPOINTS, widths) if x is None)
+        out["fonts"][f"{family}-{weight}"] = table
 json.dump(out, sys.stdout, ensure_ascii=False, separators=(",", ":"))

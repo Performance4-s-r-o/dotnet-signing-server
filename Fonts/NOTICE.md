@@ -30,3 +30,6 @@ The files here are unmodified upstream releases, so the names stand.
    copies `Fonts/*.ttf` to the output directory automatically.
 3. Add the upstream license file to `LICENSES/` and a row to the table above.
 4. Register the family in `Services/AppFonts.cs`.
+5. To offer it in the signature appearance too: add it to `FAMILIES` in `tools/gen-font-metrics.py`,
+   regenerate `Services/SignatureDesign/font-metrics.json`, add it to `SignatureLayoutModel.FontFamilies`
+   and give it a fallback in `FontMetrics.DrawableFamily`. The portal's `lib/signature-layout` must match.
